@@ -3,6 +3,9 @@ import type { MorePick } from './more-link.ts';
 
 export const PICKS: readonly MorePick[] = [
 	{ id: "inline-toc", name: "Inline TOC", desc: "A live table of contents inside any note." },
-	{ id: "shared-blocks", name: "Shared Blocks", desc: "Write a block once, reuse it in any note." },
+	{ id: "split-by-heading", name: "Split by Heading", desc: "Split a note into one note per heading." },
 	{ id: "folder-counts", name: "Folder Counts", desc: "Note counts on every folder in the explorer." },
 ];
+
+/** The page of the last row of the settings block (Pro page or shop), or null for none. */
+export const PRO_PAGE: string | null = 'https://plugins.bolsterfy.com/obsidian-plugins?ref=more-list-item-callouts';

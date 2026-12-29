@@ -1,9 +1,9 @@
 {
   "id": "list-item-callouts",
   "name": "List Item Callouts",
-  "version": "0.4.1",
+  "version": "0.4.2",
   "minAppVersion": "1.0.0",
-  "description": "Highlight single list items as coloured callouts by starting them with a character such as & ! ? or @. Compatible with List Callouts notes.",
+  "description": "Make one bullet stand out: start it with ! for important, ? for a question or $ for money, and it gets its colour. It stays plain text. Change the symbols and colours, and see every marked item in a sidebar. Reads List Callouts notes.",
   "author": "Siulved54",
   "authorUrl": "https://github.com/perezamadorluisenrique-gif",
   "isDesktopOnly": false
