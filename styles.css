@@ -76,6 +76,47 @@ li.lic-callout {
   border-color: var(--text-error);
 }
 
+/* On a phone Obsidian keeps the rows of a list on one line, which squeezed the
+   three fields until nothing could be read: name on top, then the fields, then
+   the colours and buttons. */
+.is-phone .modal .setting-group.mod-list .setting-item.lic-setting-row {
+  flex-direction: column;
+  align-items: stretch;
+  gap: var(--size-4-2);
+}
+
+.is-phone .modal .setting-group.mod-list .lic-setting-row .setting-item-control {
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  width: 100%;
+}
+
+.is-phone .modal .lic-setting-row .setting-item-control input[type='text'] {
+  flex: 1 1 38%;
+  width: auto;
+  min-width: 0;
+}
+
+.is-phone .modal .lic-setting-row .setting-item-control input[type='text']:first-child {
+  flex: 0 0 56px;
+  padding-inline: var(--size-4-1);
+  text-align: center;
+}
+
+/* Fills what is left of the first line, so the colours always start the next one. */
+.is-phone .modal .lic-setting-row .setting-item-control input[type='text']:nth-child(2) {
+  flex-basis: calc(60% - 56px - 2 * var(--size-4-2));
+}
+
+.is-phone .modal .lic-setting-row .setting-item-control input[type='color'] {
+  flex: 0 0 auto;
+  width: 44px;
+}
+
+.is-phone .modal .lic-setting-row .setting-item-control input[type='color'] + .extra-setting-button {
+  margin-inline-start: auto;
+}
+
 /* Overview sidebar. */
 .lic-overview {
   padding: var(--size-4-2);

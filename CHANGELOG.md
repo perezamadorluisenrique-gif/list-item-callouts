@@ -4,6 +4,10 @@ The release workflow uses the section named after the version being released
 as the release description, so every version needs one. `npm version <x.y.z>`
 renames the `Unreleased` heading below to that version.
 
+## 0.4.3
+
+- Settings on a phone: the character, name and icon of each callout can be read and edited again; the three fields were squeezed to nothing.
+
 ## 0.4.2
 
 - Settings: a last row in the list of other plugins opens my shop. This plugin stays free and has no paid version.
